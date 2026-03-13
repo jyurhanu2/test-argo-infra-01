@@ -1,0 +1,19 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: front-ingress
+  namesoace: delivery
+spec:
+  ingressClassName : nginx
+  rules:
+  #- host: <Host>
+    http:
+      paths:
+      - pathType: Prefix # /member, /post
+        path: "/"
+        backend:
+          service:
+            name: front-svc
+            port: 
+              number: 12345
+ 

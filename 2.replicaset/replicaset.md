@@ -1,0 +1,62 @@
+### replicaset
+
+- cd 2.replicaset
+- kubectl apply -f 1.pod-replicaset.yml
+- kubectl get pod
+- kubectl get rs
+- kubectl get rs -o ....
+- kubectl describe rs
+- kubectl delete rs
+- kubectl delete rs rs-basic
+- kubectl get pod
+- kubectl apply -f ./
+- kubectl get rs
+- kubectl get pod
+- kubectl delete pod rs=basic-gsqkz
+- kubectl get pod
+- kubectl apply -f ./
+- kubectl get rs
+- kubectl scale rs rs-basic --replicas 3
+- kubectl get rs
+- kubectl get pod
+- kubectl scale rs rs-basic --replicas 0
+- kubectl get pod
+- kubectl get rs
+- kubectl scale rs rs-basic --replicas 1
+- kubectl get pod
+- kubectl delete rs rs-basic
+- kubectl get rs
+
+### rs-update
+
+- kubectl apply -f 2.rs-update.yml
+- kubectl get rs
+- kubectl get pod
+- kubectl get pod --show-labels
+- kubectl apply -f 2.rs-update.yml
+- kubectl get pod --show-labels
+- kubectl delete pod rs-rollback-h5wk9
+- kubectl get pod --show-labels
+- kubectl get rs
+- kubectl scale rs rs-rollback --replicas=0
+- kubectl scale rs rs-rollback --replicas=3
+- kubectl get pod --show-labels
+
+- kubectl apply -f 2.rs-update.yml
+- kubectl get rs -o wide
+- kubectl describe pod
+- kubectl get pod
+- kubectl delete pod rs-rollback-jb686
+- kubectl get pod
+- docker pull nginx:1.25.4
+- kubectl delete pod rs-rollback-hmjzs
+- kubectl get pod
+- kubectl describe | findstr "Image:"
+- kubectl scale rs rs-rollback --replicas=0
+- kubectl scale rs rs-rollback --replicas=3
+- kubectl describe | findstr "Image:"
+- kubectl delete -f 2.rs-update.yml
+- kubectl get rs
+- docker images
+- docker rmi -f ....
+- docker images

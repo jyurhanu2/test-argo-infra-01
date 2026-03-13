@@ -1,0 +1,39 @@
+### kubectl 명령어
+- kubectl get nodes
+- kubectl get pod
+- kubectl apply -f ./1.pod-basic.yml
+- kubectl get pod
+- kubectl describe pod
+- kubectl describe pod myapp
+- docker images
+- docker pull nginx:latest
+- docker images
+- kubectl apply -f ./1.pod-basic.yml
+- kubectl get pod
+- kubectl delete -f ./
+- kubectl get pod
+- kubectl delete -f ./1.pod-basic.yml
+- kubectl apply -f ./1.pod-basic.yml
+- kubectl get pod
+- kubectl get pod -o wide
+- kubectl exec -it myapp -- bash
+- curl 10.244.2.4
+- nginx -s stop
+- kubectl delete pod myapp
+- kubectl get pod
+
+- kubectl apply -f ./
+- kubectl get pod
+- kubectl get pod --show-labels
+- kubectl get pod -L app,env
+- kubectl label pod label-app-4 app=app-4
+- kubectl label pod label-app-4 env=111 grout=222
+- kubectl get pod --show-labels
+- kubectl label pod-app-4 app=1212 --overwrite
+- kubectl get pod --show-labels
+- kubectl label pod label-app-4 app- env-
+- kubectl get pod --show-labels
+- kubectl get pod --selector env=prod --show-labels
+- kubectl delete pod --all
+- kubectl get pod
+- 
